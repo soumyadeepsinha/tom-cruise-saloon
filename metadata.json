@@ -1,0 +1,8 @@
+
+{
+  "name": "Tom Cruise saloon - Premium Grooming Experience",
+  "description": "A sophisticated single-page website for Tom Cruise saloon in Kolkata, featuring modern design, service showcases, and an AI-powered style assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
